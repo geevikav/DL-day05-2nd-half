@@ -126,3 +126,11 @@ Open Swagger UI at `http://127.0.0.1:8000/docs`.
 Select `POST /predict-batch`, click **Try it out**, enter the example request from above, and click **Execute**.
 
 The API will return predictions for all submitted tickets, including category, priority, and confidence.
+## Demo Checklist
+
+1. Start the FastAPI server using `uvicorn app:app --reload`.
+2. Open Swagger UI at `http://127.0.0.1:8000/docs`.
+3. Test the `GET /health` endpoint.
+4. Test the `POST /predict` endpoint with a sample support ticket.
+5. Test the `POST /predict-batch` endpoint with multiple tickets.
+6. Run automated tests using `pytest -v`.
