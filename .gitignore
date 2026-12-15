@@ -1,0 +1,5 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+distilbert_category_model/
+distilbert_category_results/

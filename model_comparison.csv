@@ -1,0 +1,3 @@
+Model,Accuracy,Macro F1,Training time (seconds),Inference time per ticket (seconds)
+TF-IDF + Logistic Regression,1.0,1.0,0.2010056972503662,0.0003062672085232205
+DistilBERT,1.0,1.0,598.5592329502106,0.10374868975745308
